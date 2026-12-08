@@ -3,5 +3,5 @@ description: 'cross-org composite action for allowlist enforcement testing'
 runs:
   using: 'composite'
   steps:
-    - run: echo "hello from v1"
+    - run: echo "hello from v2"
       shell: bash
