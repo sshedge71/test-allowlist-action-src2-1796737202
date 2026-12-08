@@ -1,0 +1,7 @@
+name: 'Test Allowlist Action 2'
+description: 'cross-org composite action for allowlist enforcement testing'
+runs:
+  using: 'composite'
+  steps:
+    - run: echo "hello from v1"
+      shell: bash
